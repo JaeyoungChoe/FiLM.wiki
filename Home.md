@@ -1,7 +1,8 @@
 ## 1. 논문
 ### 1-1) 논문
-- [FinBERT : A Pre-trained Financial Language Representation Model for Financial Text Mining (**Zhuang Liu, 2021.01**)](https://www.ijcai.org/proceedings/2020/0622.pdf)
-- [FinBERT : Financial Sentiment Analysis with Pre-trained Language Models (**Dogu Tan Araci, 2019.08**)](https://arxiv.org/pdf/1908.10063.pdf)
+- [FinBERT : A Pre-trained Financial Language Representation Model for Financial Text Mining (**Zhuang Liu, 2021**)](https://www.ijcai.org/proceedings/2020/0622.pdf)
+- [FinBERT : Financial Sentiment Analysis with Pre-trained Language Models (**Dogu Tan Araci, 2019**)](https://arxiv.org/pdf/1908.10063.pdf)
+- [FinBERT: A Pretrained Language Model for Financial Communications (**Yi Yang, 2020**)](https://arxiv.org/pdf/2006.08097.pdf)
 ### 1-2) 사전학습 데이터
 | 사용한 모델 | 데이터 이름 | 크기 정보 | 상세 설명 |
 | --- | --- | --- | --- |
@@ -12,10 +13,11 @@
 | Dogu Tan Araci 2019 | [TRC2-financial](https://trec.nist.gov/data/reuters/reuters.html) | 46143 docs, 29M words | 금융 키워드 필터링 함 |
 
 ### 1-3) 성능 비교
-| 모델 | 
-| --- |
-| Zhuang Liu 2021 |
+| 모델 | Financial PhraseBank | FiQA Task 1 |
+| --- | --- | --- |
+| Zhuang Liu 2021 | 
 | Dogu Tan Araci 2019 |
+| Yi Yang 2020 |
 
 ## 2. 데이터
 ### 2-1) 크롤링 데이터
