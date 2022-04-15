@@ -12,18 +12,11 @@
 | Zhuang Liu 2021 | [Reddit Finance QA](https://www.reddit.com/) | 5GB, 1.62B words |  |
 | Dogu Tan Araci 2019 | [TRC2-financial](https://trec.nist.gov/data/reuters/reuters.html) | 46143 docs, 29M words | 금융 키워드 필터링 함 |
 
-### 1-3) 성능 비교
-| 모델 | Financial PhraseBank | FiQA Task 1 |
-| --- | --- | --- |
-| Zhuang Liu 2021 | 
-| Dogu Tan Araci 2019 |
-| Yi Yang 2020 |
-
 ## 2. 데이터
 ### 2-1) 크롤링 데이터
-| 데이터 이름 | 크기 정보 | 상세 설명 |   
-| --- | --- | --- |
-| FINWEB | 18.6MB | 8012 articles |
+| 데이터 이름 | 크기 정보 | 상세 설명 | 논문 데이터 여부 | 
+| --- | --- | --- | --- |
+| FINWEB | 18.6MB | 8012 articles | Zhuang Liu 2021 |
 ### 2-2) 데이터 형식
 ```json
 [
