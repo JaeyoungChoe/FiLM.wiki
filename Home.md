@@ -11,6 +11,9 @@
 | Zhuang Liu 2021 | [Yahoo Finance](https://finance.yahoo.com/) | 19GB, 4.71B words | (논문발행년도) 최근 4년간 |
 | Zhuang Liu 2021 | [Reddit Finance QA](https://www.reddit.com/) | 5GB, 1.62B words |  |
 | Dogu Tan Araci 2019 | [TRC2-financial](https://trec.nist.gov/data/reuters/reuters.html) | 46143 docs, 29M words | 금융 키워드 필터링 함 |
+| Yi Yang 2020 | [Corporate Reports 10-K & 10-Q](https://www.sec.gov/edgar.shtml) | - | 상장기업 연간보고서 |
+| Yi Yang 2020 | [Earnings Call Transcripts](https://seekingalpha.com/) | - | 회사 경영진 및 투자자들의 분기별 컨퍼런스 내용 |
+| Yi Yang 2020 | Analyst Reports | - | 정량적 정보 및 분석 제공 |
 
 ## 2. 데이터
 ### 2-1) 크롤링 데이터
